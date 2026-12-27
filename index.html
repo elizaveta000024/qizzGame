@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Quiz game</title>
+  </head>
+  <body>
+    <div class="start-game" id="start-blok">
+      <div class="game-title">
+        Your<br />
+        Quiz
+      </div>
+      <div class="input">
+        <label for="user-name" class="input-lable">Enter your name</label>
+        <input type="text" id="user-name" class="game-input" />
+      </div>
+      <div>
+        <button id="btn" class="btn">Start</button>
+      </div>
+    </div>
+
+    <div class="main-game" id="main-game">
+      <section class="game-header">
+        <div>
+          <button class="exit" id="exit">Exit to menu</button>
+        </div>
+        <div class="number-input">
+          <label for="num-now" class="num-now">Qestion number:</label>
+          <input type="text" disabled id="num-now" class="num-qestion" />
+          <label for="num-qestion" class="num-qestion"
+            >All qestions number:</label
+          >
+          <input type="text" disabled id="num-qestion" class="num-qestion" />
+        </div>
+      </section>
+      <section class="qestion-section">
+        <div class="main-qestion" id="qestions">
+          <div class="qestion-timer" id="timer">30</div>
+        </div>
+      </section>
+      <section class="sections-answers">
+        <div class="answers-btn" id="answerOne"></div>
+        <div class="answers-btn" id="answerTwo"></div>
+        <div class="answers-btn" id="answerThree"></div>
+      </section>
+    </div>
+
+    <div id="finis_game" class="finis-game">
+      <section class="finish-title">
+        <h1 class="finish-title-one">Игра окончена</h1>
+        <h2 class="finish-title-two">Вот твой результат</h2>
+      </section>
+      <section class="finish-result">
+        <div class="result">
+          <div class="" id="num_result_good"></div>
+          <div>/</div>
+          <div class="" id="num_all_qestion"></div>
+        </div>
+        <div class="name-result" id="text-result"></div>
+      </section>
+      <section class="finish-points">
+        <div class="good-results" id="good-result"></div>
+        <div class="bad-results" id="bad-result"></div>
+      </section>
+      <section class="finish-btns">
+        <button class="btn-again" id="play-again">Играть снова</button>
+        <button class="btn-again" id="back-menu">Вернуться в меню</button>
+      </section>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

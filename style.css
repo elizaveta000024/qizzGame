@@ -1,0 +1,51 @@
+@import url("https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&display=swap");
+@import url(./allStyles/startGame.css);
+@import url(./allStyles/mainGame.css);
+@import url(./allStyles/finishGame.css);
+@import url(./allStyles/media.css);
+body {
+  font-family: "Baloo 2", sans-serif;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  background-color: #004643;
+}
+.start-game {
+  margin: 0 auto;
+  padding: 20px 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 100px;
+  align-items: center;
+}
+.start-game-active {
+  display: none;
+}
+.btn {
+  background-color: #f8c660;
+  border-radius: 20px;
+  height: 59px;
+  text-align: center;
+  font-size: 24px;
+  color: #ffff;
+  border: none;
+  cursor: pointer;
+  width: 100vh;
+}
+.btn:hover {
+  background-color: inherit;
+  border: 1px solid black;
+  color: black;
+  transform: translateY(-2px);
+}
+.game-input {
+  height: 59px;
+  background-color: inherit;
+  border: 2px solid white;
+  border-radius: #ffff;
+  border-radius: 20px;
+  width: 100vh;
+  font-size: 20px;
+  font-family: "Baloo 2", sans-serif;
+}

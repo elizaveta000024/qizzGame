@@ -1,0 +1,108 @@
+.finis-game {
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: darkslategrey;
+  width: 100%;
+  display: none;
+}
+.finish-title {
+  margin-bottom: 30px;
+  margin-top: 30px;
+}
+.finish-title-one {
+  font-size: 50px;
+  font-weight: bold;
+  margin: 0;
+  color: white;
+}
+.finish-title-two {
+  font-size: 40px;
+  font-weight: bold;
+  margin: 0;
+  color: white;
+}
+
+.result {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background-color: dimgrey;
+  aspect-ratio: 1 / 1;
+  padding: 18px;
+  font-size: 40px;
+  font-weight: bold;
+  color: white;
+  margin-bottom: 30px;
+  width: 300px;
+}
+.name-result {
+  font-size: 30px;
+  font-weight: bold;
+  color: darkolivegreen;
+}
+.finish-points {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 20px;
+  gap: 30px;
+  font-size: 30px;
+  font-family: "Baloo 2", sans-serif;
+}
+.good-results {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: green;
+  border-radius: 20px;
+  width: 150px;
+  height: 70px;
+}
+.bad-results {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: red;
+  border-radius: 20px;
+  width: 150px;
+  height: 70px;
+}
+.finish-btns {
+  margin-top: 20px;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.btn-again {
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 330px;
+  height: 50px;
+  border-radius: 10px;
+  border: none;
+  background-color: blue;
+  color: white;
+  font-family: "Baloo 2", sans-serif;
+  font-size: 20px;
+  transition:
+    background-color 0.3s ease,
+    transform 0.2s ease;
+}
+.btn-again:hover {
+  background-color: inherit;
+  border: 1px solid white;
+  transform: translateY(-2px);
+}
+.finish-game-active {
+  display: flex;
+}

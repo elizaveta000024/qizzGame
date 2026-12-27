@@ -1,0 +1,101 @@
+.main-game {
+  margin: 0 auto;
+  padding: 20px 30px;
+  display: none;
+  flex-direction: column;
+  gap: 100px;
+  background-color: #eff0f3;
+  width: 100%;
+  height: 100vh;
+}
+.game-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.sections-answers {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+}
+.answers-btn {
+  height: 59px;
+  border: 2px solid white;
+  border-radius: #ffff;
+  border-radius: 20px;
+  width: 100vh;
+  font-size: 29px;
+  background-color: #ffff;
+  cursor: pointer;
+  text-align: center;
+}
+.qestion-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.main-qestion {
+  width: 80%;
+  background-color: #ffff;
+  position: relative;
+  z-index: 0;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.qestion-timer {
+  position: absolute;
+  z-index: 1;
+  aspect-ratio: 1 / 1;
+  text-align: center;
+  font-size: 32px;
+  background-color: #ffff;
+  padding: 18px;
+  border-radius: 50%;
+  top: -60px;
+}
+.exit {
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 330px;
+  height: 50px;
+  border-radius: 10px;
+  border: none;
+  background-color: #f8c660;
+  color: white;
+  font-family: "Baloo 2", sans-serif;
+  font-size: 20px;
+  transition:
+    background-color 0.3s ease,
+    transform 0.2s ease;
+}
+.exit:hover {
+  background-color: inherit;
+  border: 1px solid black;
+  color: black;
+  transform: translateY(-2px);
+}
+
+.main-game-active {
+  display: flex;
+}
+
+.num-qestion {
+  background-color: inherit;
+  border-radius: 20px;
+  font-size: 20px;
+  color: black;
+  border: none;
+}
+.number-input {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}

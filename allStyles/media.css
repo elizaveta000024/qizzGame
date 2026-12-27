@@ -1,0 +1,66 @@
+/* ================= ПЛАНШЕТЫ  ================= */
+@media (max-width: 1032px) {
+  /* --- 1. Начало игры  --- */
+  .game-input {
+    width: 60vh !important;
+  }
+  .btn {
+    width: 60vh !important;
+  }
+  .start-game {
+    padding: 100px 20px !important;
+  }
+
+  /* --- 2. Экран с вопросами (.main-game) --- */
+  .answers-btn {
+    width: 50vh;
+  }
+  .exit {
+    width: 160px;
+    margin-right: 20px;
+  }
+  .main-qestion {
+    font-size: 20px;
+    padding: 10px 10px;
+  }
+  .num-qestion {
+    width: 100px;
+  }
+  .answer-btn {
+    font-size: 24px;
+  }
+
+  /* --- 3. Экран с результатами (.finish-game) --- */
+}
+
+/* ================= ТЕЛЕФОНЫ ================= */
+@media (max-width: 427px) {
+  /* --- 1. Начало игры (.start-game) --- */
+  .game-input {
+    width: 40vh !important;
+  }
+  .btn {
+    width: 40vh !important;
+  }
+
+  /* --- 2. Экран с вопросами (.main-game) --- */
+  .answers-btn {
+    width: 30vh;
+  }
+  .exit {
+    width: 60px;
+    margin-right: 20px;
+  }
+  .main-qestion {
+    font-size: 15px;
+    padding: 8px 8px;
+  }
+  .num-qestion {
+    width: 60px;
+  }
+  .answer-btn {
+    font-size: 24px;
+  }
+
+  /* --- 3. Экран с результатами (.finish-game) --- */
+}

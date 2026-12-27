@@ -1,0 +1,26 @@
+.input {
+  display: flex;
+  gap: 10px;
+  flex-direction: column;
+}
+.input-lable {
+  font-size: 18px;
+  font-weight: 500;
+  color: #eeeff2;
+}
+.game-title {
+  aspect-ratio: 1 / 1;
+  text-align: center;
+  font-size: 40px;
+  color: 004643;
+  background-color: #ffff;
+  padding: 40px;
+  border-radius: 50%;
+  margin: 0 auto;
+}
+.start-game {
+  display: none;
+}
+.text-result {
+  padding-right: 20px;
+}
